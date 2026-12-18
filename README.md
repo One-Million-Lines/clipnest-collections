@@ -81,7 +81,7 @@ frontend/
 
 ```bash
 cd frontend
-npm install
+npm ci --include=dev
 npm run dev
 ```
 

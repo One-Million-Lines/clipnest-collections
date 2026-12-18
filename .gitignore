@@ -28,3 +28,6 @@ prompt*.txt
 
 # Local document store (runtime data)
 backend/data/
+
+# TypeScript build cache
+*.tsbuildinfo
